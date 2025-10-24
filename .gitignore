@@ -1,0 +1,9 @@
+# Dependencies
+/node_modules
+
+# Build and report output
+/target/
+
+# IDE directories
+.idea/
+.vscode/
