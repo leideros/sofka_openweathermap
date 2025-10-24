@@ -25,7 +25,7 @@ Sigue estos pasos para configurar el entorno de pruebas:
 **Paso 1: Clonar el Repositorio**
 
 ```bash
-git clone <URL_DEL_REPOSITORIO>
+git clone https://github.com/leideros/sofka_openweathermap.git
 cd sofka_openweathermap
 ```
 
